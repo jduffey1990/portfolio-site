@@ -19,7 +19,7 @@ function Footer() {
           </a>
           <a
             className="fd-footer__link"
-            href="https://www.linkedin.com/in/jordanduffey"
+            href="https://www.linkedin.com/in/jordan-duffey/"
             target="_blank"
             rel="noreferrer"
             aria-label="LinkedIn"

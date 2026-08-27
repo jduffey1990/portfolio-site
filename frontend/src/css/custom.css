@@ -235,6 +235,101 @@ body, html, .container-fluid {
   margin: 0;
 }
 
+/* Social links (About page) */
+.fd-social-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.fd-social-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1 1 240px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 20px 24px;
+  text-decoration: none;
+  color: var(--color-text-primary);
+  transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+
+.fd-social-card:hover {
+  transform: translateY(-3px);
+}
+
+.fd-social-card__icon {
+  flex-shrink: 0;
+  transition: transform var(--transition);
+}
+
+.fd-social-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.fd-social-card__label {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.fd-social-card__handle {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+.fd-social-card__arrow {
+  flex-shrink: 0;
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: opacity var(--transition), transform var(--transition);
+}
+
+.fd-social-card:hover .fd-social-card__arrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* GitHub — monochrome, brightens like GitHub's own dark UI */
+.fd-social-card--github .fd-social-card__icon {
+  color: var(--color-text-primary);
+}
+
+.fd-social-card--github:hover {
+  border-color: #ffffff;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1), 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+.fd-social-card--github:hover .fd-social-card__icon {
+  transform: rotate(-8deg);
+}
+
+/* LinkedIn — official brand blue accent */
+.fd-social-card--linkedin .fd-social-card__icon {
+  color: #0a66c2;
+}
+
+.fd-social-card--linkedin:hover {
+  border-color: #0a66c2;
+  box-shadow: 0 0 0 1px rgba(10, 102, 194, 0.25), 0 8px 20px rgba(10, 102, 194, 0.15);
+}
+
+.fd-social-card--linkedin:hover .fd-social-card__icon {
+  transform: scale(1.12);
+}
+
+@media (max-width: 600px) {
+  .fd-social-grid {
+    flex-direction: column;
+  }
+}
+
 /* Letter-of-reference badge — emerald like tech tags, signals an attached document */
 .fd-lor-badge {
   display: inline-flex;
