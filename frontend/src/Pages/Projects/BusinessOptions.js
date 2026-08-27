@@ -2,6 +2,13 @@ import ProjectsCard from "./ProjectsCard";
 
 const VENTURES = [
   {
+    title: "Room Selector 5000",
+    description:
+      "A fairer way for a group to split beds — and what each person pays — in a rented house. Everyone ranks the beds they'd accept and nudges prices up or down, and the allocator assigns beds and sets prices so nobody prefers anyone else's bed at its price. Serverless Firebase build: Firestore rules as the entire access-control layer, Cloud Functions for allocation and email, and a Claude-powered listing importer that turns a pasted rental listing into a pre-filled draft trip.",
+    tags: ["React", "Vite", "Tailwind", "Firebase", "Firestore", "Cloud Functions", "Claude API"],
+    url: "https://www.roomselector5000.com",
+  },
+  {
     title: "Mozaiq",
     description:
       "Wholesale matchmaking platform built on a microservices architecture. Three independent services — users, companies, and business verification — each with its own AWS Lambda pipeline, Neon PostgreSQL database, and Terraform-managed infrastructure. Built a RAG-based AI advisor using pgvector embeddings and GPT-4o tool-calling so brands can conversationally discover retail distribution partners.",
