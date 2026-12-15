@@ -6,7 +6,6 @@ const VENTURES = [
     description:
       "Wholesale matchmaking platform built on a microservices architecture. Three independent services — users, companies, and business verification — each with its own AWS Lambda pipeline, Neon PostgreSQL database, and Terraform-managed infrastructure. Built a RAG-based AI advisor using pgvector embeddings and GPT-4o tool-calling so brands can conversationally discover retail distribution partners.",
     tags: ["TypeScript", "Hapi.js", "AWS Lambda", "Terraform", "PostgreSQL", "pgvector", "Docker", "OpenAI", "RAG"],
-    url: "https://github.com/jduffey1990/mozaiqReadMe",
   },
   {
     title: "Tower of Babble",
@@ -20,7 +19,6 @@ const VENTURES = [
     description:
       "GCP award-winning startup — top-three most compelling startup of 2024. Full-stack development working directly with the C-suite. Implemented a fully integrated Stripe billing system that eliminated nearly 100% of manual operations involvement.",
     tags: ["Vue.js", "Django", "PostgreSQL", "Stripe", "GCP"],
-    url: "http://getpomarium.com",
   },
   {
     title: "Room Selector 5000",
@@ -50,7 +48,7 @@ function BusinessOptions() {
               title={title}
               description={description}
               tags={tags}
-              onClick={() => window.open(url, "_blank")}
+              url={url}
             />
           ))}
         </div>

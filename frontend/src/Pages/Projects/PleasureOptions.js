@@ -68,7 +68,7 @@ function PleasureOptions() {
               title={title}
               description={description}
               tags={tags}
-              onClick={() => window.open(url, "_blank")}
+              url={url}
             />
           ))}
         </div>

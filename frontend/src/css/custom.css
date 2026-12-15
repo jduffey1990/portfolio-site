@@ -455,14 +455,14 @@ body, html, .container-fluid {
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
   padding: 24px;
-  cursor: pointer;
   display: flex;
   flex-direction: column;
   gap: 16px;
+  text-decoration: none;
   transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
 }
 
-.fd-project-card:hover {
+a.fd-project-card:hover {
   border-color: var(--color-accent);
   transform: translateY(-3px);
   box-shadow: 0 8px 32px rgba(37, 99, 235, 0.15);
