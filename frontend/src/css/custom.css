@@ -31,6 +31,17 @@ body, html, .container-fluid {
   font-family: var(--font-sans);
 }
 
+/* The container has no padding, so Bootstrap's negative row margins would push the page past the viewport. */
+.main-content > .row {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.main-content > .row > .col-12 {
+  padding-left: 0;
+  padding-right: 0;
+}
+
 /* ============================================================
    CONTENT SECTIONS
    ============================================================ */
