@@ -1,0 +1,26 @@
+[
+  {
+    "path": "/",
+    "file": "index.html",
+    "title": "Fox Dog Software Development | Denver Full-Stack and iOS",
+    "description": "Denver-based software consultancy taking products from idea to production: serverless AWS backends, polished iOS apps, and the cloud infrastructure behind them."
+  },
+  {
+    "path": "/about",
+    "file": "about.html",
+    "title": "About Jordan Duffey | Fox Dog Software Development",
+    "description": "Meet Jordan Duffey, the full-stack engineer behind Fox Dog Software Development. Background, education, testimonials, and letters of reference."
+  },
+  {
+    "path": "/projects",
+    "file": "projects.html",
+    "title": "Projects | Fox Dog Software Development",
+    "description": "Products built by Fox Dog: Mozaiq, Tower of Babble on the App Store, Pomarium, Room Selector 5000, and open-source work on GitHub."
+  },
+  {
+    "path": "/contact",
+    "file": "contact.html",
+    "title": "Contact | Fox Dog Software Development",
+    "description": "Have a web, serverless, or iOS project in mind? Reach Fox Dog Software Development in Denver by email, LinkedIn, or GitHub."
+  }
+]

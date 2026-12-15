@@ -18,7 +18,9 @@
         crossorigin="anonymous"
     >
     <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <title>Fox Dog Development</title>
+    <title><%= htmlWebpackPlugin.options.title %></title>
+    <meta name="description" content="<%= htmlWebpackPlugin.options.description %>">
+    <link rel="canonical" href="<%= htmlWebpackPlugin.options.canonical %>">
 </head>
 <body>
     <div id="root"></div>
